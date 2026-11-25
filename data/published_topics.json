@@ -284,5 +284,16 @@
     "externalUrl": "https://en.wikipedia.org/wiki/Anna_Maria_Island",
     "externalDomain": "wikipedia.org",
     "publishedAt": "2026-11-21T20:32:37.438Z"
+  },
+  {
+    "file": "calculating-daily-fuel-consumption-energy-demands.html",
+    "slug": "calculating-daily-fuel-consumption-energy-demands",
+    "title": "Calculating Daily Fuel Consumption Energy Demands",
+    "category": "others",
+    "topic": "Calculating Energy Demands Behind Daily Fuel Consumption",
+    "keyword": "calories per day",
+    "externalUrl": "https://www.eia.gov/energyexplained/units-and-calculators/",
+    "externalDomain": "eia.gov",
+    "publishedAt": "2026-11-25T23:04:09.948Z"
   }
 ]
