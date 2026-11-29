@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.genalphamagazines.com/articles/why-9292-korean-bbq-dominates-late-night-cravings</loc>
+    <news:news>
+      <news:publication>
+        <news:name>GenAlpha Magazines</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T21:37:11.294Z</news:publication_date>
+      <news:title>Why 9292 Korean BBQ Dominates Late Night Cravings</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.genalphamagazines.com/articles/calculating-daily-fuel-consumption-energy-demands</loc>
     <news:news>
       <news:publication>
