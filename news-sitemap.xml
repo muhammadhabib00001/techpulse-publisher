@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.genalphamagazines.com/articles/understanding-habitats-and-how-wild-ecosystems-thrive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>GenAlpha Magazines</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T21:49:12.439Z</news:publication_date>
+      <news:title>Understanding Habitats and How Wild Ecosystems Thrive</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.genalphamagazines.com/articles/find-an-active-huckberry-promo-code-for-outdoor-gear</loc>
     <news:news>
       <news:publication>
