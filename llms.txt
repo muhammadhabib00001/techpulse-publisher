@@ -25,6 +25,7 @@ GenAlpha Magazines publishes verified international news, diplomatic development
 - [Opinion & Analysis](https://www.genalphamagazines.com/categories/opinion): Signed columns, editorial perspectives, policy arguments, and analytical essays.
 
 ## Recent Dispatches
+- [How IHSA Football Playoffs Crown Illinois Champions](https://www.genalphamagazines.com/articles/how-ihsa-football-playoffs-crown-illinois-champions): Learn how IHSA football playoffs crown Illinois champions through regular season qualifiers, enrollment divisions, playoff points, and state title games.
 - [How a Classic Map of Manhattan Opens Historic Streets](https://www.genalphamagazines.com/articles/how-a-classic-map-of-manhattan-unlocks-historic-streets): Discover how historic Manhattan maps reveal buried streams, Dutch colonial lanes, and lost topographical features hidden beneath the modern street grid.
 - [Releasing Power with the ATI Alpha Maxx: Deep Guide](https://www.genalphamagazines.com/articles/unleashing-power-with-the-ati-alpha-maxx-deep-guide): Explore hardware architecture, dual-chip performance benchmarks, and optimization steps in this engineering guide to the ATI Alpha Maxx platform.
 - [Understanding Habitats and How Wild Ecosystems Thrive](https://www.genalphamagazines.com/articles/understanding-habitats-and-how-wild-ecosystems-thrive): Discover how wild habitats function, support biodiversity, and sustain delicate food webs with real ecological data and conservation science.
